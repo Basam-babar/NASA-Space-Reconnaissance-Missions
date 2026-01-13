@@ -1,0 +1,15 @@
+NASA MISSION REPORT
+-------------------
+Q1 GRAPH ANALYSIS
+  Directed: False
+  Connected: True
+
+Q2 RELATION ANALYSIS
+  Reflexive: True
+  Symmetric: False
+  Transitive: False
+
+Q3 OPTIMIZATION & LOGIC
+  Path Cost: 1400
+  MST Cost: 1900
+  Logic Valid: True

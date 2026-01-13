@@ -1,0 +1,17 @@
+<START_SATELLITE_NETWORK>
+satellite_count@5|connection_type$BIDIRECTIONAL
+<NODE_DATA>
+SAT_001|latitude%45.23|longitude%-122.45|altitude@350
+SAT_002|latitude%46.12|longitude%-123.67|altitude@355
+SAT_003|latitude%47.50|longitude%-121.90|altitude@360
+SAT_004|latitude%48.00|longitude%-122.10|altitude@352
+SAT_005|latitude%45.90|longitude%-124.00|altitude@348
+</NODE_DATA>
+<EDGE_DATA>
+SAT_001$SAT_002|bandwidth@100|latency%20|cost$500
+SAT_001$SAT_003|bandwidth@120|latency%15|cost$450
+SAT_002$SAT_003|bandwidth@80|latency%25|cost$600
+SAT_003$SAT_004|bandwidth@150|latency%10|cost$400
+SAT_004$SAT_005|bandwidth@90|latency%30|cost$550
+</EDGE_DATA>
+</START_SATELLITE_NETWORK>
